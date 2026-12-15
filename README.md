@@ -4,3 +4,4 @@ The public privacy policy and terms of use for the DockTalk app by Explorer Tech
 
 - Privacy Policy: https://explorer-tech-solutions.github.io/docktalk-privacy/
 - Terms of Use: https://explorer-tech-solutions.github.io/docktalk-privacy/terms.html
+- Support: https://explorer-tech-solutions.github.io/docktalk-privacy/support.html
